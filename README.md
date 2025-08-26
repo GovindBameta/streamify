@@ -1,4 +1,4 @@
-Chat & Video Calling App
+Chat & Video Calling Web App
 
 ---
 
